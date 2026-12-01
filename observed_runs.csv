@@ -9,3 +9,4 @@ asof_date,model,model_version,flagged,created_at_ist,run_id,code_commit
 2026-11-26,results_advance_5d,v1,0,2026-11-26 20:30:04,20261126T2030,c08cf6f
 2026-11-27,results_advance_5d,v1,0,2026-11-27 20:30:00,20261127T2030,c08cf6f
 2026-11-30,results_advance_5d,v1,0,2026-11-30 20:30:01,20261130T2030,c08cf6f
+2026-12-01,results_advance_5d,v1,0,2026-12-01 20:33:06,20261201T2033,c08cf6f
