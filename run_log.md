@@ -70,3 +70,4 @@ Missed or failed days are logged and skipped. Predictions are never backfilled.
 | 2026-12-01 20:33 | OK | 2026-12-01 | 2484 | scored 10 date-model-horizon results |
 | 2026-12-01 22:31 | ALREADY_DONE | 2026-12-01 | 0 |  |
 | 2026-12-02 07:49 | ALREADY_DONE | 2026-12-01 | 0 | pr 2026-11-28: error:ConnectionError; mto 2026-11-28: error:ConnectionError; pr 2026-11-29: error:ConnectionError; mto 2026-11-29: error:ConnectionError; register refresh failed (SSLError); using previous copy |
+| 2026-12-02 20:30 | OK | 2026-12-02 | 2484 | scored 10 date-model-horizon results |
