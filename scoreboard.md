@@ -1,6 +1,6 @@
 # Scoreboard (forward-only)
 
-Updated 2026-12-03 08:00 IST. Prediction days logged: 14. Days with a matured score: 12.
+Updated 2026-12-03 20:30 IST. Prediction days logged: 15. Days with a matured score: 13.
 
 Only predictions written to `predictions.csv` before their outcome window opened are counted here.
 Backtest and dress-rehearsal numbers never appear in this file.
@@ -13,16 +13,16 @@ yet. `days needed for t=2` assumes the IC measured so far is the true IC, which 
 
 | model | horizon | days | eff_obs | first | last | ic_mean | ic_sd | ic_t | top_excess_mean | top_hit | brier | ic_ex_ref_mean | days needed for t=2 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| ear_drift_60 | 1 | 11 | 11.0 | 2026-11-13 | 2026-11-30 | 0.0275 | 0.0770 | 1.18 | 0.23% | 53.61% | 0.2498 | 0.0294 | 31 |
-| ear_drift_60 | 5 | 7 | 1.4 | 2026-11-13 | 2026-11-23 | 0.0777 | 0.0496 | 1.85 | 1.31% | 60.90% | 0.2493 | 0.0894 | 8 |
-| ens_mom_ear | 1 | 11 | 11.0 | 2026-11-13 | 2026-11-30 | 0.0234 | 0.0817 | 0.95 | 0.01% | 51.64% | 0.2498 | 0.0282 | 49 |
-| ens_mom_ear | 5 | 7 | 1.4 | 2026-11-13 | 2026-11-23 | 0.0163 | 0.0746 | 0.26 | -0.53% | 45.71% | 0.2498 | 0.0800 | 419 |
-| mom_12_1 | 1 | 12 | 12.0 | 2026-11-12 | 2026-11-30 | 0.0202 | 0.1223 | 0.57 | 0.08% | 51.02% | 0.2499 |  | 147 |
-| mom_12_1 | 5 | 8 | 1.6 | 2026-11-12 | 2026-11-23 | -0.0403 | 0.1389 | -0.37 | -0.33% | 47.96% | 0.2506 |  | 237 |
-| random | 1 | 12 | 12.0 | 2026-11-12 | 2026-11-30 | -0.0050 | 0.0428 | -0.40 | -0.06% | 48.33% | 0.2500 | -0.0054 | 297 |
-| random | 5 | 8 | 1.6 | 2026-11-12 | 2026-11-23 | 0.0085 | 0.0295 | 0.36 | 0.03% | 50.00% | 0.2500 | 0.0066 | 241 |
-| rev_5 | 1 | 12 | 12.0 | 2026-11-12 | 2026-11-30 | 0.0225 | 0.1443 | 0.54 | 0.02% | 50.00% | 0.2499 | 0.0199 | 164 |
-| rev_5 | 5 | 8 | 1.6 | 2026-11-12 | 2026-11-23 | 0.0113 | 0.1091 | 0.13 | -0.63% | 42.75% | 0.2500 | -0.0049 | 1856 |
+| ear_drift_60 | 1 | 12 | 12.0 | 2026-11-13 | 2026-12-01 | 0.0283 | 0.0735 | 1.33 | 0.26% | 54.64% | 0.2498 | 0.0269 | 27 |
+| ear_drift_60 | 5 | 8 | 1.6 | 2026-11-13 | 2026-11-25 | 0.0651 | 0.0582 | 1.41 | 1.43% | 61.29% | 0.2494 | 0.0730 | 16 |
+| ens_mom_ear | 1 | 12 | 12.0 | 2026-11-13 | 2026-12-01 | 0.0378 | 0.0924 | 1.42 | 0.08% | 52.50% | 0.2497 | 0.0267 | 24 |
+| ens_mom_ear | 5 | 8 | 1.6 | 2026-11-13 | 2026-11-25 | 0.0353 | 0.0876 | 0.51 | -0.13% | 48.50% | 0.2495 | 0.0676 | 123 |
+| mom_12_1 | 1 | 13 | 13.0 | 2026-11-12 | 2026-12-01 | 0.0386 | 0.1346 | 1.03 | 0.14% | 52.90% | 0.2497 |  | 49 |
+| mom_12_1 | 5 | 9 | 1.8 | 2026-11-12 | 2026-11-25 | -0.0066 | 0.1646 | -0.05 | 0.36% | 51.70% | 0.2502 |  | 12446 |
+| random | 1 | 13 | 13.0 | 2026-11-12 | 2026-12-01 | -0.0022 | 0.0421 | -0.19 | -0.06% | 48.46% | 0.2500 | -0.0018 | 1482 |
+| random | 5 | 9 | 1.8 | 2026-11-12 | 2026-11-25 | 0.0005 | 0.0365 | 0.02 | 0.01% | 50.00% | 0.2500 | 0.0007 | 91705 |
+| rev_5 | 1 | 13 | 13.0 | 2026-11-12 | 2026-12-01 | 0.0170 | 0.1396 | 0.44 | 0.02% | 50.00% | 0.2499 | 0.0173 | 270 |
+| rev_5 | 5 | 9 | 1.8 | 2026-11-12 | 2026-11-25 | 0.0347 | 0.1238 | 0.38 | -0.26% | 45.56% | 0.2498 | 0.0175 | 255 |
 
 `top_excess_mean`: top-decile mean return minus the universe mean, before costs. `top_hit`: share of
 top-decile names beating the universe median. `brier`: 0.25 is what a coin flip scores. `ic_ex_ref_mean`:
@@ -38,21 +38,21 @@ bought once, held and sold the same way, at a stock's charges, which slightly ov
 
 | portfolio | hold | total_return | after_tax_total_return | cagr | vol | max_drawdown | turnover_per_year | cost_drag_per_year | unfilled_buys | blocked_sells | total_return_if_silent_holdings_go_to_zero | writeoffs |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| universe, equal weight, all 500 (after costs) | 21d | 0.14% | -0.48% | 2.82% | 3.79% | -0.42% | 6.0 | 2.62% | 0.1 | 0.0 |  |  |
-| NIFTYBEES buy and hold (no trading costs) | - | 1.54% | 0.88% | 34.40% | 17.02% | -1.63% |  |  |  |  |  |  |
-| MOM30IETF buy and hold (Nifty 200 Momentum 30 fund) | - | -0.23% | -0.65% | -4.28% | 14.93% | -3.59% |  |  |  |  |  |  |
-| MOMENTUM50 buy and hold (Nifty 500 Momentum 50 fund) | - | 0.67% | 0.19% | 13.77% | 19.29% | -3.64% |  |  |  |  |  |  |
-| Nifty 50 price index (not investable) | - | 1.47% |  | 32.57% | 19.19% | -1.84% |  |  |  |  |  |  |
-| random top 20 | 5d | -1.32% | -1.58% | -22.78% | 8.99% | -1.27% | 38.1 | 17.14% | 0.0 | 0.0 | -1.32% | 0.0 |
-| random top 20 | 20d | -0.14% | -0.35% | -2.60% | 3.91% | -0.52% | 6.3 | 2.75% | 0.0 | 0.0 | -0.14% | 0.0 |
-| mom_12_1 top 20 | 5d | 4.16% | 3.10% | 120.25% | 18.87% | -3.23% | 15.3 | 6.80% | 0.0 | 0.0 | 4.16% | 0.0 |
-| mom_12_1 top 20 | 20d | 3.09% | 2.32% | 80.43% | 9.23% | -1.02% | 6.3 | 2.75% | 0.0 | 0.0 | 3.09% | 0.0 |
-| rev_5 top 20 | 5d | -0.90% | -1.21% | -16.03% | 14.38% | -4.48% | 37.9 | 17.04% | 0.0 | 0.0 | -0.90% | 0.0 |
-| rev_5 top 20 | 20d | 0.29% | 0.03% | 5.80% | 5.42% | -1.26% | 6.3 | 2.75% | 0.0 | 0.0 | 0.29% | 0.0 |
-| ear_drift_60 top 20 | 5d | 6.06% | 4.61% | 213.00% | 11.60% | -0.76% | 10.6 | 4.62% | 0.0 | 0.0 | 6.06% | 0.0 |
-| ear_drift_60 top 20 | 20d | 2.77% | 2.08% | 69.91% | 5.56% | -0.19% | 5.8 | 2.54% | 0.0 | 0.0 | 2.77% | 0.0 |
-| ens_mom_ear top 20 | 5d | 4.05% | 3.02% | 116.07% | 13.91% | -1.86% | 12.2 | 5.39% | 0.0 | 0.0 | 4.05% | 0.0 |
-| ens_mom_ear top 20 | 20d | 2.10% | 1.55% | 49.64% | 5.71% | -0.46% | 5.8 | 2.54% | 0.0 | 0.0 | 2.10% | 0.0 |
+| universe, equal weight, all 500 (after costs) | 21d | 0.28% | -0.40% | 5.16% | 3.68% | -0.42% | 6.0 | 2.62% | 0.1 | 0.0 |  |  |
+| NIFTYBEES buy and hold (no trading costs) | - | 1.55% | 0.89% | 31.84% | 16.36% | -1.63% |  |  |  |  |  |  |
+| MOM30IETF buy and hold (Nifty 200 Momentum 30 fund) | - | 0.26% | -0.17% | 4.74% | 14.50% | -3.59% |  |  |  |  |  |  |
+| MOMENTUM50 buy and hold (Nifty 500 Momentum 50 fund) | - | 1.28% | 0.67% | 25.71% | 18.68% | -3.64% |  |  |  |  |  |  |
+| Nifty 50 price index (not investable) | - | 1.38% |  | 27.98% | 18.46% | -1.92% |  |  |  |  |  |  |
+| random top 20 | 5d | -1.24% | -1.55% | -20.06% | 8.67% | -1.27% | 39.0 | 17.56% | 0.0 | 0.0 | -1.24% | 0.0 |
+| random top 20 | 20d | -0.07% | -0.30% | -1.22% | 3.77% | -0.52% | 6.3 | 2.75% | 0.0 | 0.0 | -0.07% | 0.0 |
+| mom_12_1 top 20 | 5d | 4.39% | 3.28% | 116.73% | 18.14% | -3.23% | 15.1 | 6.73% | 0.0 | 0.0 | 4.39% | 0.0 |
+| mom_12_1 top 20 | 20d | 3.18% | 2.38% | 75.82% | 8.89% | -1.02% | 6.3 | 2.75% | 0.0 | 0.0 | 3.18% | 0.0 |
+| rev_5 top 20 | 5d | -1.33% | -1.59% | -21.39% | 13.91% | -4.48% | 38.8 | 17.49% | 0.0 | 0.0 | -1.33% | 0.0 |
+| rev_5 top 20 | 20d | 0.50% | 0.20% | 9.43% | 5.27% | -1.26% | 6.3 | 2.75% | 0.0 | 0.0 | 0.50% | 0.0 |
+| ear_drift_60 top 20 | 5d | 5.74% | 4.35% | 173.30% | 11.60% | -0.76% | 10.6 | 4.65% | 0.0 | 0.0 | 5.74% | 0.0 |
+| ear_drift_60 top 20 | 20d | 2.59% | 1.91% | 58.53% | 5.59% | -0.19% | 5.8 | 2.56% | 0.0 | 0.0 | 2.59% | 0.0 |
+| ens_mom_ear top 20 | 5d | 4.89% | 3.68% | 136.18% | 13.53% | -1.86% | 11.9 | 5.25% | 0.0 | 0.0 | 4.89% | 0.0 |
+| ens_mom_ear top 20 | 20d | 2.63% | 1.96% | 59.62% | 5.70% | -0.46% | 5.8 | 2.56% | 0.0 | 0.0 | 2.63% | 0.0 |
 
 `random` is the control: any model that cannot beat it has shown nothing. The hurdle for a stock-picking
 model is the first row (own the whole universe); the hurdle for bothering at all is NIFTYBEES. A model
@@ -84,7 +84,7 @@ Running numbers between checkpoints decide nothing.
 
 | signal | horizon | sessions | judged_on_sessions | events | mean_excess | t | required_t | after_costs | after_costs_one_session_later | status |
 |---|---|---|---|---|---|---|---|---|---|---|
-| results_advance_5d | 5 | 5 | 5 | 0 |  |  | 1.96 |  |  | too early: 5 of 250 sessions, 0 of 200 events |
+| results_advance_5d | 5 | 6 | 6 | 0 |  |  | 1.96 |  |  | too early: 6 of 250 sessions, 0 of 200 events |
 
 Reported, not required:
 
@@ -101,16 +101,16 @@ would take to raise the alarm: weak signals decay quietly.
 
 | model | horizon | expected_ic | observations | forward_ic | cusum | alarm_at | state | sessions_to_detect_total_loss | retire_rule_met |
 |---|---|---|---|---|---|---|---|---|---|
-| mom_12_1 | 1 | 0.0062 | 12 | 0.0202 | 0.00 | 43.57 | ok | 1064 |  |
+| mom_12_1 | 1 | 0.0062 | 13 | 0.0386 | 0.00 | 43.57 | ok | 1064 |  |
 | mom_12_1 | 5 | 0.0158 | 2 | -0.0087 | 0.22 | 19.51 | ok | 1175 |  |
 | mom_12_1 | 20 | 0.0256 | 0 |  | 0.00 | 10.22 | ok | 1581 |  |
-| rev_5 | 1 | 0.0114 | 12 | 0.0225 | 0.90 | 33.22 | ok | 506 |  |
+| rev_5 | 1 | 0.0114 | 13 | 0.0170 | 1.37 | 33.22 | ok | 506 |  |
 | rev_5 | 5 | 0.0157 | 2 | -0.0031 | 0.20 | 17.71 | ok | 898 |  |
 | rev_5 | 20 | 0.0044 | 0 |  | 0.00 | 13.15 | ok | 3420 |  |
-| ear_drift_60 | 1 | 0.0072 | 11 | 0.0275 | 1.97 | 30.71 | ok | 412 |  |
+| ear_drift_60 | 1 | 0.0072 | 12 | 0.0283 | 1.45 | 30.71 | ok | 412 |  |
 | ear_drift_60 | 5 | 0.0135 | 2 | 0.0675 | 0.00 | 15.25 | ok | 605 |  |
 | ear_drift_60 | 20 | 0.0205 | 0 |  | 0.00 | 8.25 | ok | 891 |  |
-| ens_mom_ear | 1 | 0.0077 | 11 | 0.0234 | 0.00 | 38.71 | ok | 763 |  |
+| ens_mom_ear | 1 | 0.0077 | 12 | 0.0378 | 0.00 | 38.71 | ok | 763 |  |
 | ens_mom_ear | 5 | 0.0179 | 2 | 0.0318 | 0.00 | 18.07 | ok | 949 |  |
 | ens_mom_ear | 20 | 0.0285 | 0 |  | 0.00 | 9.65 | ok | 1347 |  |
 
@@ -124,6 +124,6 @@ There is no champion, so nothing can graduate. Where each challenger stands on t
 
 | model | scored_sessions | ic_20 | ic_t | t_needed | ic_5 |
 |---|---|---|---|---|---|
-| ear_drift_60 | 0 of 500 |  |  | 2.0 | 0.0777 |
-| ens_mom_ear | 0 of 500 |  |  | 2.0 | 0.0163 |
+| ear_drift_60 | 0 of 500 |  |  | 2.0 | 0.0651 |
+| ens_mom_ear | 0 of 500 |  |  | 2.0 | 0.0353 |
 
