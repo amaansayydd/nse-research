@@ -1,6 +1,6 @@
 # Scoreboard (forward-only)
 
-Updated 2026-12-03 22:30 IST. Prediction days logged: 15. Days with a matured score: 13.
+Updated 2026-12-04 07:46 IST. Prediction days logged: 15. Days with a matured score: 13.
 
 Only predictions written to `predictions.csv` before their outcome window opened are counted here.
 Backtest and dress-rehearsal numbers never appear in this file.
