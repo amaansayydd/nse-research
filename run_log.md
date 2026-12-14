@@ -105,3 +105,4 @@ Missed or failed days are logged and skipped. Predictions are never backfilled.
 | 2026-12-13 07:45 | ALREADY_DONE | 2026-12-11 | 0 |  |
 | 2026-12-13 20:30 | ALREADY_DONE | 2026-12-11 | 0 |  |
 | 2026-12-13 22:30 | ALREADY_DONE | 2026-12-11 | 0 |  |
+| 2026-12-14 07:54 | ALREADY_DONE | 2026-12-11 | 0 | pr 2026-12-12: error:ConnectionError; mto 2026-12-12: error:ConnectionError; pr 2026-12-13: error:ConnectionError |
