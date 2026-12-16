@@ -45,3 +45,5 @@ asof_date,ensemble,component,weight,ic_sum,ic_n
 2026-12-14,ens_mom_ear,ear_drift_60,0.498464,0.0,0
 2026-12-15,ens_mom_ear,mom_12_1,0.499041,0.130411,2
 2026-12-15,ens_mom_ear,ear_drift_60,0.500959,0.149076,1
+2026-12-16,ens_mom_ear,mom_12_1,0.497217,0.221588,3
+2026-12-16,ens_mom_ear,ear_drift_60,0.502783,0.315477,2
