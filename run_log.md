@@ -140,3 +140,4 @@ Missed or failed days are logged and skipped. Predictions are never backfilled.
 | 2026-12-25 08:36 | ALREADY_DONE | 2026-12-24 | 0 | pr 2026-12-25: error:ConnectionError; mto 2026-12-25: error:ConnectionError; symbolchange ConnectionError; register refresh failed (ConnectionError); using previous copy |
 | 2026-12-25 20:42 | ALREADY_DONE | 2026-12-24 | 0 |  |
 | 2026-12-25 22:38 | ALREADY_DONE | 2026-12-24 | 0 |  |
+| 2026-12-26 07:45 | ALREADY_DONE | 2026-12-24 | 0 | pr 2026-12-25: error:ConnectionError; mto 2026-12-25: error:ConnectionError; pr 2026-12-26: error:ConnectionError; mto 2026-12-26: error:ConnectionError; symbolchange ConnectionError; register refresh failed (ConnectionError); using previous copy |

@@ -12685,3 +12685,7 @@ date,source,status,bytes,sha256,fetched_at_utc
 2026-12-25,mto,404,0,,2026-12-25T15:12:57+00:00
 2026-12-25,pr,404,0,,2026-12-25T17:08:17+00:00
 2026-12-25,mto,404,0,,2026-12-25T17:08:17+00:00
+2026-12-25,pr,error:ConnectionError,0,,2026-12-26T03:16:30+00:00
+2026-12-25,mto,error:ConnectionError,0,,2026-12-26T03:30:02+00:00
+2026-12-26,pr,error:ConnectionError,0,,2026-12-26T04:15:00+00:00
+2026-12-26,mto,error:ConnectionError,0,,2026-12-26T04:15:23+00:00
