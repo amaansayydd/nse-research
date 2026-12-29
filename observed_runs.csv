@@ -28,3 +28,4 @@ asof_date,model,model_version,flagged,created_at_ist,run_id,code_commit
 2026-12-23,results_advance_5d,v1,0,2026-12-23 20:33:22,20261223T2033,c08cf6f
 2026-12-24,results_advance_5d,v1,0,2026-12-24 20:42:31,20261224T2042,c08cf6f
 2026-12-28,results_advance_5d,v1,0,2026-12-28 20:30:01,20261228T2030,c08cf6f
+2026-12-29,results_advance_5d,v1,4,2026-12-29 20:43:17,20261229T2043,c08cf6f
