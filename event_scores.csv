@@ -1,0 +1,5 @@
+asof_date,model,model_version,symbol,horizon,ret,universe_ret,excess,excess_late,mom_tenth_ret,uni_rank,scored_through
+2026-12-29,results_advance_5d,v1,ADANIPOWER,1,-0.024078,-0.015734,-0.008345,0.016761,-0.009757,30.0,2027-01-01
+2026-12-29,results_advance_5d,v1,IDFCFIRSTB,1,0.001376,-0.015734,0.01711,0.006322,-0.009674,147.0,2027-01-01
+2026-12-29,results_advance_5d,v1,KFINTECH,1,-0.000606,-0.015734,0.015128,-0.00737,-0.011831,251.0,2027-01-01
+2026-12-29,results_advance_5d,v1,NAM-INDIA,1,0.002996,-0.015734,0.018729,0.002845,-0.009466,193.0,2027-01-01
